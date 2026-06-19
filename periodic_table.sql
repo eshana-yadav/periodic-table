@@ -16,17 +16,17 @@ SET xmloption = content;
 SET client_min_messages = warning;
 SET row_security = off;
 
-DROP DATABASE periodic_table;
+-- DROP DATABASE periodic_table;
 --
 -- Name: periodic_table; Type: DATABASE; Schema: -; Owner: postgres
 --
 
-CREATE DATABASE periodic_table WITH TEMPLATE = template0 ENCODING = 'UTF8' LC_COLLATE = 'C.UTF-8' LC_CTYPE = 'C.UTF-8';
+-- CREATE DATABASE periodic_table WITH TEMPLATE = template0 ENCODING = 'UTF8' LC_COLLATE = 'C.UTF-8' LC_CTYPE = 'C.UTF-8';
 
 
-ALTER DATABASE periodic_table OWNER TO postgres;
+-- ALTER DATABASE periodic_table OWNER TO postgres;
 
-\connect periodic_table
+-- \connect periodic_table
 
 SET statement_timeout = 0;
 SET lock_timeout = 0;
